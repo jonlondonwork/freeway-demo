@@ -1,0 +1,35 @@
+2:"$Sreact.fragment"
+3:"/freeway-demo/_next/static/chunks/0qcwgg-9n4fqc.js"
+4:"/freeway-demo/_next/static/chunks/3zzvuy9c7_coy.js"
+5:"/freeway-demo/_next/static/chunks/2a08fw6h7q-1j.js"
+6:I[63492,["$3","$4","$5"],"default"]
+7:I[7289,["$3","$4","$5"],"default"]
+e:"/freeway-demo/_next/static/chunks/0-lg-gg6zfwpl.js"
+f:"/freeway-demo/_next/static/chunks/2maznsgd-7ama.js"
+10:I[84104,["$3","$4","$5","$e","$f"],""]
+11:I[17145,["$3","$4","$5","$e","$f"],"QuoteBasket"]
+16:"ViewportBoundary"
+17:I[92277,["$3","$4","$5"],"$16"]
+18:"MetadataBoundary"
+19:I[92277,["$3","$4","$5"],"$18"]
+1a:"$Sreact.suspense"
+9:X
+9:C
+a:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","div",null,{"className":"px-gutter py-2","children":["$","nav",null,{"aria-label":"Breadcrumb","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-x-1 text-sm text-text-muted","children":[["$","li","Home",{"className":"inline-flex items-center gap-1","children":[false,["$","$L10",null,{"href":"/","className":"inline-flex min-h-11 items-center underline-offset-4 hover:text-text hover:underline force-hover:underline","children":"Home"}]]}],["$","li","Quote basket",{"className":"inline-flex items-center gap-1","children":[["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.75","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","focusable":"false","className":"size-5 shrink-0 size-4","children":["$","path",null,{"d":"M9 6l6 6-6 6"}]}],["$","span",null,{"aria-current":"page","className":"inline-flex min-h-11 items-center font-medium text-text","children":"Quote basket"}]]}]]}]}]}],["$","section",null,{"aria-labelledby":"basket-title","className":"bg-surface text-text px-gutter py-section-sm","children":[["$","div",null,{"className":"@container grid gap-4","children":[["$","p",null,{"className":"type-label text-text-muted","children":"Request a quote"}],["$","h1",null,{"id":"basket-title","className":"type-display break-words text-display-sm @md:text-display-md @2xl:text-display-lg","children":["Your quote basket","$undefined"]}],["$","p",null,{"className":"max-w-lede text-lg text-text-muted","children":"Check your products and quantities, then tell us where to send the quote. There's no payment and no commitment."}]]}],["$","div",null,{"className":"mt-block","children":["$","$L11",null,{"content":{"title":"Quote basket","description":"Review the products you've chosen and request one quote for all of them.","breadcrumbLabel":"Breadcrumb","breadcrumb":[{"label":"Home","href":"/"},{"label":"Quote basket"}],"eyebrow":"Request a quote","heading":"Your quote basket","lede":"Check your products and quantities, then tell us where to send the quote. There's no payment and no commitment.","loading":"Loading your basket…","summary":{"one":"1 product, {items} in total","other":"{lines} products, {items} in total","itemOne":"1 item","itemOther":"{count} items"},"listLabel":"Products in your basket","lineLabels":{"quantity":"Quantity of {name}","decrease":"Decrease quantity of {name}","increase":"Increase quantity of {name}","remove":"Remove","removeFull":"Remove {name} from the basket","colour":"Colour","configuration":"Configuration"},"removed":"Removed {name}.","undo":"Undo","addMore":{"label":"Add more products","href":"/templates/product-list/"},"pricingNote":"Prices, delivery and lead times come with your quote. NHS Supply Chain codes are included where a product has one.","empty":{"title":"Your quote basket is empty","body":"Choose a product, its size and colour, then add it to your quote. You can add as many products as you need and request one quote for them all.","primary":{"label":"Browse products","href":"/templates/product-list/"},"secondary":{"label":"Ask us a question","href":"/templates/contact/"}},"form":{"heading":"Your details","intro":"We'll reply by email with a quote for everything in your basket.","requiredLabel":"Required","optionalLabel":"Optional","fields":{"name":{"label":"Full name","error":"Enter your full name"},"jobTitle":{"label":"Job title"},"organisation":{"label":"Organisation","hint":"For example, the NHS trust, hospital or practice.","error":"Enter your organisation"},"email":{"label":"Work email","error":"Enter your email address","invalid":"Enter an email address in the right format, like name@nhs.net"},"phone":{"label":"Phone","invalid":"Enter a phone number using digits, like 01234 567 890"},"postcode":{"label":"Delivery postcode","hint":"Helps us include delivery in the quote.","invalid":"Enter a UK postcode, like SW1A 1AA"},"notes":{"label":"Anything else?","hint":"Delivery dates, site access, or questions about the products."}},"errorSummary":"There's a problem","submit":"Request quote","demoNote":"[Example] This is a demo: nothing is sent."},"success":{"title":"Thank you. Your quote request is ready.","body":"Your reference is {reference}. We'll email a quote to {email} within {{quote response time}}.","demoNote":"[Example] In this demo nothing was sent and the reference is made up. Your basket has been cleared.","listHeading":"What you asked for","primary":{"label":"Back to products","href":"/templates/product-list/"},"secondary":{"label":"Contact us","href":"/templates/contact/"}}}}]}]]}]],["$L12","$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$a"}}]]
+b:[["children",{"s":"quote-basket","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$9","s":"$a"},"c":"$Qd"}]]
+1:[["children",{"s":"templates","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Quote basket · Freeway Medical (Design preview)"}],["$","meta","1",{"name":"description","content":"Review the products you've chosen and request one quote for all of them."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow, noarchive, nosnippet, noimageindex"}],["$","meta","3",{"name":"googlebot","content":"noindex, nofollow, noimageindex"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$a"}},"a":"$@1c","u":"$@1d","b":"I0_QpfAyGPpZPDAsyPGcG"}
+1e:I[92277,["$3","$4","$5"],"OutletBoundary"]
+12:["$","script","script-0",{"src":"/freeway-demo/_next/static/chunks/0-lg-gg6zfwpl.js","async":true}]
+13:["$","script","script-1",{"src":"/freeway-demo/_next/static/chunks/2maznsgd-7ama.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+1d:true
+a:300
+1f:null
+a:C
+1c:0
+c:"$undefined"
+8:"$undefined"
+1b:"$undefined"
+15:"$undefined"
